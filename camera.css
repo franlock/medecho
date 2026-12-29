@@ -1,0 +1,48 @@
+#meCamera{box-sizing:border-box;padding:0;width:min(520px,96vw);max-width:96vw;max-height:94vh;max-height:94dvh;background:#fcfaf3;color:#0e4037;border:1px solid #e8eee4;border-radius:24px;overscroll-behavior:contain;overflow:auto;box-shadow:0 26px 72px #001c1750}
+#meCamera::backdrop{background:#062e2ae0}
+#meCamera [hidden]{display:none!important}
+#meCamera .mc-top,#meCamera .mc-actions{display:flex;align-items:center;gap:10px;justify-content:space-between}
+#meCamera>.mc-top{position:sticky;top:0;z-index:3;background:#fcfaf3;padding:10px clamp(12px,4vw,22px)}
+#meCamera h2,#meCamera h3{margin:0;line-height:1.3;text-align:left}
+#meCamera h2{font-size:1.21rem}
+#meCamera h3{font-size:1rem}
+#meCamera .mc-body{padding:0 clamp(12px,4vw,22px) max(18px,env(safe-area-inset-bottom))}
+#meCamera button{display:inline-flex;align-items:center;justify-content:center;max-width:100%;min-width:0;min-height:46px;background:#fff;color:#0b5042;border-radius:13px;border:1px solid #bdcfc8;padding:9px 12px;font:inherit;font-size:.95rem;font-weight:650;cursor:pointer;line-height:1.35;touch-action:manipulation;overflow-wrap:anywhere}
+#meCamera button:focus-visible{outline:3px solid #b05d10;outline-offset:2px}
+#meCamera button:active{transform:scale(.99)}
+#meCamera #meCamExit{width:46px;height:46px;flex-shrink:0;border-radius:50%;font:normal 28px/1 system-ui;border:0;background:#e6eee5;color:#105342}
+#meCamera .mc-lens{height:clamp(172px,40vh,350px);height:clamp(172px,40dvh,350px);position:relative;isolation:isolate;background:#102c27;border-radius:18px;overflow:hidden}
+#meCamera video{display:block;width:100%;height:100%;object-fit:contain;opacity:0}
+#meCamera .mc-view,#meCamera .mc-placeholder{pointer-events:none;position:absolute;inset:0;display:grid;place-items:center}
+#meCamera .mc-view{inset:13px;border-radius:13px;border:2px solid #acf5d6;mask:linear-gradient(90deg,#000 25px,transparent 25px calc(100% - 25px),#000 calc(100% - 25px)),linear-gradient(#000 25px,transparent 25px calc(100% - 25px),#000 calc(100% - 25px));mask-composite:intersect}
+#meCamera .mc-placeholder i{display:grid;place-items:center;width:56px;height:42px;border:2px solid #b4ebcf;border-radius:9px;position:relative}
+#meCamera .mc-placeholder i:before{content:"";width:18px;height:18px;border:2px solid #b4ebcf;border-radius:50%}
+#meCamera .mc-placeholder i:after{content:"";position:absolute;left:14px;right:14px;top:-7px;height:5px;border:2px solid #b4ebcf;border-radius:5px 5px 0 0;border-bottom:0}
+#meCamera.mc-playing video{opacity:1}
+#meCamera.mc-playing .mc-placeholder{display:none}
+#meCamera #meCamStatus{font-size:.91rem;line-height:1.45;padding:10px 0;min-height:46px;overflow-wrap:anywhere;font-weight:620;color:#154c41}
+#meCamera #meCamStatus.mc-ok{color:#087054}
+#meCamera #meCamStatus.mc-ok:before{content:"✓";margin-right:6px}
+#meCamera .mc-actions{flex-wrap:wrap;align-items:stretch}
+#meCamera .mc-actions button{flex:1 1 96px;min-height:50px}
+#meCamera #meCamPause,#meCamera #meCamRetry,#meCamera #meCamCapture{background:#075547;border-color:#075547;color:#fff}
+#meCamera #meCamCapture:before{content:"";width:14px;height:14px;background:#ebf9eb;outline:2px solid #ebf9eb;outline-offset:2px;border-radius:50%;flex:none;margin-right:5px}
+#meCamera p{margin:10px 0 0;color:#425f56;font-size:.85rem;line-height:1.5;overflow-wrap:anywhere}
+#meCamera .mc-history{margin-top:14px;border-top:1px solid #d6dfd6;padding-top:8px}
+#meCamera .mc-history p{margin:1px 0 10px}
+#meCamera #meCamClear{border:0;background:none;font-size:.88rem}
+#meCamera #meCamList{display:grid;gap:8px}
+#meCamera #meCamList button{width:100%;justify-content:space-between;letter-spacing:.05em;font-variant-numeric:tabular-nums;font-weight:600;text-align:left}
+#meCamera #meCamList button:after{content:"›";font-size:1.2rem}
+@media (max-height:530px){#meCamera .mc-lens{height:32vh;min-height:100px}#meCamera>.mc-top{padding-block:4px}}
+@media (prefers-reduced-motion:reduce){#meCamera button{transition:none}}
+#meCamera[data-mode=scan]:has(.mc-history:not([hidden])) .mc-lens{height:clamp(150px,37dvh,310px)}
+@media(max-height:720px){#meCamera[data-mode=scan]:has(.mc-history:not([hidden])) .mc-lens{height:clamp(105px,29dvh,205px)}}
+
+.cross09{display:flex;align-items:center;flex-wrap:wrap;gap:9px 12px;background:#edf7f4;color:#133e38;border:1px solid #bbddd4;border-radius:18px;padding:14px 16px;margin:0 0 18px}
+.cross09>div:first-child{flex:1 1 156px}
+.cross09 small{display:block;line-height:1.55;font-size:.82em}
+.cross09>button{background:#085f51;color:white;min-height:44px;padding:8px 14px;border:0}
+.cross09 .stats09{display:flex;flex:1 0 100%;flex-wrap:wrap;gap:6px}
+.cross09 .stats09 button{padding:6px 10px;min-height:44px;font-size:.9em}
+.cross09 .different,.cross09 .unreadable{background:#fff3df;border-color:#dbaf6c;color:#703914}

@@ -1,0 +1,13 @@
+{
+  "private": true,
+  "scripts": {
+    "test": "node tests/check.cjs && node tests/diff.cjs && node tests/units.cjs && node tests/priority.cjs && node tests/registry.cjs && node tests/barcode.cjs && node tests/lookup.cjs && node tests/camera.cjs && node tests/translate.cjs && node tests/frame.cjs && node tests/language.cjs && node tests/intervals.cjs && node tests/bilingual09.cjs && node tests/cross09.cjs && node tests/names10.cjs && node tests/curve11.cjs && node tests/measure12.cjs && node tests/links13.cjs && node tests/guards14.cjs && node tests/guards15.cjs && node tests/guards16.cjs && node tests/guards17.cjs && node tests/guards18.cjs && node tests/guards191.cjs && node tests/layout20.cjs && node tests/layout21.cjs && node tests/layout22.cjs && node tests/layout23.cjs && node tests/evidence24.cjs && node tests/camera24.cjs && node tests/flow24.cjs",
+    "build": "node build.cjs && node scripts/assert-public.cjs",
+    "hosted": "node build.cjs && node scripts/web19.cjs"
+  },
+  "dependencies": {
+    "@tesseract.js-data/chi_sim": "^1.0.0",
+    "@tesseract.js-data/eng": "^1.0.0",
+    "tesseract.js": "^6.0.1"
+  }
+}

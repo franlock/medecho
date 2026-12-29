@@ -1,0 +1,62 @@
+[
+  {
+    "kind": "ean",
+    "value": "1234567890128",
+    "accept": true
+  },
+  {
+    "kind": "ean",
+    "value": "111111111117",
+    "accept": true
+  },
+  {
+    "kind": "ean",
+    "value": "0000000000000",
+    "accept": false
+  },
+  {
+    "kind": "ean",
+    "value": "1234567890127",
+    "accept": false
+  },
+  {
+    "kind": "ean",
+    "value": "\uff11\uff12\uff13\uff14\uff15\uff16\uff17\uff18\uff19\uff10\uff11\uff12\uff18",
+    "accept": false
+  },
+  {
+    "kind": "ean",
+    "value": "1234-567890128",
+    "accept": false
+  },
+  {
+    "kind": "ndc",
+    "value": "1234-5678-90",
+    "accept": true
+  },
+  {
+    "kind": "ndc",
+    "value": "12345-678-90",
+    "accept": true
+  },
+  {
+    "kind": "ndc",
+    "value": "12345-6789-0",
+    "accept": true
+  },
+  {
+    "kind": "ndc",
+    "value": "00000-0000-0",
+    "accept": false
+  },
+  {
+    "kind": "ndc",
+    "value": "1234\u20105678\u201090",
+    "accept": false
+  },
+  {
+    "kind": "ndc",
+    "value": "12345-6789-01",
+    "accept": false
+  }
+]

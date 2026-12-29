@@ -1,0 +1,66 @@
+[
+  {
+    "a": "净含量 Net: 10.5 g",
+    "b": "净含量 Net: 1.05 g"
+  },
+  {
+    "a": "外箱重 Carton: 2.40 kg",
+    "b": "外箱重 Carton: 24.0 kg"
+  },
+  {
+    "a": "容积 Fill: 0.75 L",
+    "b": "容积 Fill: 7.5 L"
+  },
+  {
+    "a": "皮重 Tare: 0.030 kg",
+    "b": "皮重 Tare: 0.30 kg"
+  },
+  {
+    "a": "状态 Status: 非无菌 Non-sterile",
+    "b": "状态 Status: 无菌 Sterile"
+  },
+  {
+    "a": "箭头注 Arrow: 不可倒置 Do not invert",
+    "b": "箭头注 Arrow: 可倒置 Do invert"
+  },
+  {
+    "a": "过敏原 Allergen: 不含乳糖 Lactose-free",
+    "b": "过敏原 Allergen: 含乳糖 Lactose"
+  },
+  {
+    "a": "储存 Storage: 2-8°C",
+    "b": "储存 Storage: 8-2°C"
+  },
+  {
+    "a": "湿度 Humidity: 30-60% RH",
+    "b": "湿度 Humidity: 60-30% RH"
+  },
+  {
+    "a": "层高 Stack: 3-6 层",
+    "b": "层高 Stack: 6-3 层"
+  },
+  {
+    "a": "膜厚 Film: 25 µm",
+    "b": "膜厚 Film: 25 mm"
+  },
+  {
+    "a": "网孔 Mesh: 150 μm",
+    "b": "网孔 Mesh: 150 mm"
+  },
+  {
+    "a": "痕量标 Trace tag: 2 µg",
+    "b": "痕量标 Trace tag: 2 mg"
+  },
+  {
+    "a": "批号 Lot: N0O18",
+    "b": "批号 Lot: N0018"
+  },
+  {
+    "a": "箱码 Case: A1I7",
+    "b": "箱码 Case: A117"
+  },
+  {
+    "a": "版号 Rev: S5C3",
+    "b": "版号 Rev: 55C3"
+  }
+]

@@ -1,0 +1,236 @@
+[
+  {
+    "text": "notice",
+    "conflict": false,
+    "uncertain": false,
+    "expected": ""
+  },
+  {
+    "text": "bag",
+    "conflict": false,
+    "uncertain": false,
+    "expected": ""
+  },
+  {
+    "text": "without",
+    "conflict": false,
+    "uncertain": false,
+    "expected": "warning"
+  },
+  {
+    "text": "cannot",
+    "conflict": false,
+    "uncertain": false,
+    "expected": "warning"
+  },
+  {
+    "text": "stopwatch",
+    "conflict": false,
+    "uncertain": false,
+    "expected": ""
+  },
+  {
+    "text": "avoidance",
+    "conflict": false,
+    "uncertain": false,
+    "expected": ""
+  },
+  {
+    "text": "NO",
+    "conflict": false,
+    "uncertain": false,
+    "expected": "warning"
+  },
+  {
+    "text": "not without",
+    "conflict": false,
+    "uncertain": false,
+    "expected": "warning"
+  },
+  {
+    "text": "Never avoid",
+    "conflict": false,
+    "uncertain": false,
+    "expected": "warning"
+  },
+  {
+    "text": "Stop warning",
+    "conflict": false,
+    "uncertain": false,
+    "expected": "warning"
+  },
+  {
+    "text": "不",
+    "conflict": false,
+    "uncertain": false,
+    "expected": "warning"
+  },
+  {
+    "text": "忌警",
+    "conflict": false,
+    "uncertain": false,
+    "expected": "warning"
+  },
+  {
+    "text": "勿",
+    "conflict": false,
+    "uncertain": false,
+    "expected": "warning"
+  },
+  {
+    "text": "避免",
+    "conflict": false,
+    "uncertain": false,
+    "expected": "warning"
+  },
+  {
+    "text": "禁5mg",
+    "conflict": false,
+    "uncertain": true,
+    "expected": "warning"
+  },
+  {
+    "text": "12５",
+    "conflict": false,
+    "uncertain": true,
+    "expected": "number"
+  },
+  {
+    "text": "片mg",
+    "conflict": false,
+    "uncertain": false,
+    "expected": "number"
+  },
+  {
+    "text": "g",
+    "conflict": false,
+    "uncertain": false,
+    "expected": "number"
+  },
+  {
+    "text": "mcg mL",
+    "conflict": false,
+    "uncertain": false,
+    "expected": "number"
+  },
+  {
+    "text": "µg μg",
+    "conflict": false,
+    "uncertain": false,
+    "expected": "number"
+  },
+  {
+    "text": "毫克微克毫升",
+    "conflict": false,
+    "uncertain": false,
+    "expected": "number"
+  },
+  {
+    "text": "without 5",
+    "conflict": false,
+    "uncertain": false,
+    "expected": "warning"
+  },
+  {
+    "text": "logo",
+    "conflict": false,
+    "uncertain": true,
+    "expected": "uncertain"
+  },
+  {
+    "text": "禁5mg",
+    "conflict": true,
+    "uncertain": true,
+    "expected": "conflict"
+  },
+  {
+    "text": "μg",
+    "conflict": false,
+    "uncertain": false,
+    "expected": "number"
+  },
+  {
+    "text": "µg",
+    "conflict": false,
+    "uncertain": false,
+    "expected": "number"
+  },
+  {
+    "text": "mg",
+    "conflict": false,
+    "uncertain": false,
+    "expected": "number"
+  },
+  {
+    "text": "ⓖ",
+    "conflict": false,
+    "uncertain": false,
+    "expected": ""
+  },
+  {
+    "text": "ginseng",
+    "conflict": false,
+    "uncertain": false,
+    "expected": ""
+  },
+  {
+    "text": "１２．３",
+    "conflict": false,
+    "uncertain": false,
+    "expected": "number"
+  },
+  {
+    "text": "٣",
+    "conflict": false,
+    "uncertain": false,
+    "expected": "number"
+  },
+  {
+    "text": "500 MJ",
+    "conflict": false,
+    "uncertain": false,
+    "expected": "number"
+  },
+  {
+    "text": "０．５ 微克",
+    "conflict": false,
+    "uncertain": false,
+    "expected": "number"
+  },
+  {
+    "text": "毫升",
+    "conflict": false,
+    "uncertain": false,
+    "expected": "number"
+  },
+  {
+    "text": "unit",
+    "conflict": false,
+    "uncertain": false,
+    "expected": ""
+  },
+  {
+    "text": "Xµg",
+    "conflict": false,
+    "uncertain": false,
+    "expected": ""
+  },
+  {
+    "text": "图μg盒",
+    "conflict": false,
+    "uncertain": false,
+    "expected": "number"
+  },
+  {
+    "text": "５００ mg",
+    "conflict": false,
+    "uncertain": false,
+    "expected": "number"
+  },
+  {
+    "text": "不能",
+    "conflict": false,
+    "uncertain": false,
+    "expected": "warning"
+  }
+]

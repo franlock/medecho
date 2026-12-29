@@ -1,0 +1,23 @@
+'use strict';
+const assert=require('node:assert/strict'),db=require('../registry.js'),{lookupSKU}=require('../server/dxy.cjs');
+const ids=require('./identifiers.json');
+for(const x of ids)assert.equal(x.accept,x.kind==='ean'?!!db.ean(x.value):db.isNDC(x.value),x.value);
+const code='6900372205017',pack={drugName:'示例包装',barCode:code,approveNo:'示例',specification:'示例规格',companyName:'示例厂商'};
+const api=data=>({code:200,success:true,result:{data}});
+(async()=>{
+ let calls=0;
+ const authorizedGet=async (url,o)=>{calls++;assert.equal(url,'https://api.dxy.cn/open/medical/drug.sku.commodity.data?barCode='+code);assert.equal(o.method,'GET');return api(pack)};
+ for(const options of [{},{authorizedGet},{consent:true}])assert.equal((await lookupSKU(code,options)).status,'disabled');
+ assert.equal((await lookupSKU('6900372205016',{authorizedGet,consent:true})).status,'invalid');
+ const abort=new AbortController();abort.abort();
+ assert.equal((await lookupSKU(code,{authorizedGet,consent:true,signal:abort.signal})).status,'cancelled');assert.equal(calls,0);
+ const got=await lookupSKU(code,{authorizedGet,consent:true});
+ assert.deepEqual(got,{status:'candidate',name:'示例包装',approval:'示例',spec:'示例规格',maker:'示例厂商'});assert.equal(calls,1);
+ for(const [row,state] of [[null,'empty'],[[pack,pack],'multiple'],[{...pack,barCode:'4006381333931'},'mismatch'],[{...pack,drugName:' '},'invalid'],[{...pack,companyName:'C\u0002D'},'invalid']])assert.equal(db.skuResult(api(row),code).status,state);
+ assert.equal(db.skuResult({...api(pack),success:false},code).status,'invalid');
+ assert.equal((await lookupSKU(code,{authorizedGet:async()=>{throw Error()},consent:true})).status,'unavailable');
+ const item={openfda:{brand_name:['Example'],upc:[code],package_ndc:['12345-678-90']},set_id:'abc12345-abcd-abcd-abc0-123456789012'};
+ const envelope=(list,total=list.length)=>({meta:{results:{total}},results:list});
+ for(const [obj,id,state] of [[envelope([item]),code,'candidate'],[envelope([item]),'12345-678-90','candidate'],[envelope([item]),'12345-678-91','mismatch'],[envelope([item,item]),code,'multiple'],[envelope([]),code,'empty'],[envelope([item],5),code,'multiple'],[envelope([{...item,set_id:'https://example.test'}]),code,'invalid'],[{},code,'invalid']])assert.equal(db.labelResult(obj,id).status,state);
+ console.log('PASS',ids.length,'Grok ID cases, 13 DXY contract checks (mock transport), 8 openFDA response checks. No network.');
+})().catch(e=>{console.error(e);process.exitCode=1});

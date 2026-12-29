@@ -1,0 +1,16 @@
+'use strict';
+const assert=require('node:assert/strict');
+const {referenceKeys,alignEvidence}=require('../compare.js');
+const tests=require('./registry.json');
+for(const {text,values} of tests)assert.deepEqual(referenceKeys([{text}]).map(x=>x.value),values,text);
+const ndc='NDC 12345-123-45';
+assert.deepEqual(referenceKeys([{text:ndc},null,{text:ndc}]),[{kind:'ndc',value:ndc.slice(4),lines:[0,2]}]);
+assert.deepEqual(referenceKeys([{text:'NDC 12345-'},{text:'123-45'},{text:'国药准字H12O45678'},{text:'12345-123-45'}]),[]);
+assert.deepEqual(referenceKeys([]),[]);
+assert.equal(referenceKeys([{text:ndc+' 国 药 准 字 H12345678'}]).length,2);
+const box={x0:0,y0:0,x1:100,y1:20};
+const row=(dx)=>({bbox:{...box,x0:dx,x1:100+dx}});
+for(const [rows,want] of [[[], -1],[[row(0)],0],[[row(0),row(0)],-1],[[row(15)],0],[[row(16)],-1],[[row(14),row(16)],-1],[[null,row(100),row(1)],2],[[row(0),row(15)],-1],[[row(0),row(55)],0]])assert.equal(alignEvidence(box,rows),want);
+assert.equal(alignEvidence({...box,y1:0},[row(0)]),-1);
+assert.equal(alignEvidence({...box,x0:NaN},[row(0)]),-1);
+console.log(tests.length,'identifier fixtures + 4 line checks + 11 geometry checks passed');

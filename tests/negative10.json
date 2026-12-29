@@ -1,0 +1,380 @@
+[
+  {
+    "kind": "distinct",
+    "text": "复方感冒灵颗粒",
+    "forbid": "感冒灵颗粒",
+    "reason": "长名包含短名"
+  },
+  {
+    "kind": "distinct",
+    "text": "感冒灵颗粒",
+    "forbid": "复方感冒灵颗粒",
+    "reason": "长名包含短名"
+  },
+  {
+    "kind": "distinct",
+    "text": "复方板蓝根颗粒",
+    "forbid": "板蓝根颗粒",
+    "reason": "长名包含短名"
+  },
+  {
+    "kind": "distinct",
+    "text": "板蓝根颗粒",
+    "forbid": "复方板蓝根颗粒",
+    "reason": "长名包含短名"
+  },
+  {
+    "kind": "distinct",
+    "text": "枸地氯雷他定片",
+    "forbid": "氯雷他定片",
+    "reason": "长名包含短名"
+  },
+  {
+    "kind": "distinct",
+    "text": "氯雷他定片",
+    "forbid": "枸地氯雷他定片",
+    "reason": "长名包含短名"
+  },
+  {
+    "kind": "distinct",
+    "text": "复方片仔癀痔疮软膏",
+    "forbid": "片仔癀",
+    "reason": "长名包含短名"
+  },
+  {
+    "kind": "distinct",
+    "text": "片仔癀",
+    "forbid": "复方片仔癀痔疮软膏",
+    "reason": "长名包含短名"
+  },
+  {
+    "kind": "distinct",
+    "text": "复方片仔癀软膏",
+    "forbid": "片仔癀",
+    "reason": "长名包含短名"
+  },
+  {
+    "kind": "distinct",
+    "text": "片仔癀",
+    "forbid": "复方片仔癀软膏",
+    "reason": "长名包含短名"
+  },
+  {
+    "kind": "distinct",
+    "text": "片仔癀胶囊",
+    "forbid": "片仔癀",
+    "reason": "长名包含短名"
+  },
+  {
+    "kind": "distinct",
+    "text": "片仔癀",
+    "forbid": "片仔癀胶囊",
+    "reason": "长名包含短名"
+  },
+  {
+    "kind": "distinct",
+    "text": "小儿感冒宁颗粒",
+    "forbid": "小儿感冒颗粒",
+    "reason": "近似名称"
+  },
+  {
+    "kind": "distinct",
+    "text": "小儿感冒颗粒",
+    "forbid": "小儿感冒宁颗粒",
+    "reason": "近似名称"
+  },
+  {
+    "kind": "distinct",
+    "text": "养胃舒颗粒",
+    "forbid": "温胃舒颗粒",
+    "reason": "近似名称"
+  },
+  {
+    "kind": "distinct",
+    "text": "温胃舒颗粒",
+    "forbid": "养胃舒颗粒",
+    "reason": "近似名称"
+  },
+  {
+    "kind": "distinct",
+    "text": "阿那曲唑片",
+    "forbid": "来曲唑片",
+    "reason": "近似名称"
+  },
+  {
+    "kind": "distinct",
+    "text": "来曲唑片",
+    "forbid": "阿那曲唑片",
+    "reason": "近似名称"
+  },
+  {
+    "kind": "distinct",
+    "text": "厄贝沙坦分散片",
+    "forbid": "厄贝沙坦片",
+    "reason": "剂型或名称后缀不同"
+  },
+  {
+    "kind": "distinct",
+    "text": "厄贝沙坦片",
+    "forbid": "厄贝沙坦分散片",
+    "reason": "剂型或名称后缀不同"
+  },
+  {
+    "kind": "distinct",
+    "text": "小儿咳喘灵口服液",
+    "forbid": "小儿咳喘灵颗粒",
+    "reason": "剂型或名称后缀不同"
+  },
+  {
+    "kind": "distinct",
+    "text": "小儿咳喘灵颗粒",
+    "forbid": "小儿咳喘灵口服液",
+    "reason": "剂型或名称后缀不同"
+  },
+  {
+    "kind": "distinct",
+    "text": "感冒灵胶囊",
+    "forbid": "感冒灵颗粒",
+    "reason": "剂型或名称后缀不同"
+  },
+  {
+    "kind": "distinct",
+    "text": "感冒灵颗粒",
+    "forbid": "感冒灵胶囊",
+    "reason": "剂型或名称后缀不同"
+  },
+  {
+    "kind": "distinct",
+    "text": "连花清瘟颗粒",
+    "forbid": "连花清瘟胶囊",
+    "reason": "剂型或名称后缀不同"
+  },
+  {
+    "kind": "distinct",
+    "text": "连花清瘟胶囊",
+    "forbid": "连花清瘟颗粒",
+    "reason": "剂型或名称后缀不同"
+  },
+  {
+    "kind": "distinct",
+    "text": "三九胃泰颗粒",
+    "forbid": "三九胃泰胶囊",
+    "reason": "剂型或名称后缀不同"
+  },
+  {
+    "kind": "distinct",
+    "text": "三九胃泰胶囊",
+    "forbid": "三九胃泰颗粒",
+    "reason": "剂型或名称后缀不同"
+  },
+  {
+    "kind": "distinct",
+    "text": "盐酸特比萘芬喷雾剂",
+    "forbid": "盐酸特比萘芬乳膏",
+    "reason": "剂型或名称后缀不同"
+  },
+  {
+    "kind": "distinct",
+    "text": "盐酸特比萘芬乳膏",
+    "forbid": "盐酸特比萘芬喷雾剂",
+    "reason": "剂型或名称后缀不同"
+  },
+  {
+    "kind": "distinct",
+    "text": "盐酸氨溴索注射液",
+    "forbid": "盐酸氨溴索口服溶液",
+    "reason": "剂型或名称后缀不同"
+  },
+  {
+    "kind": "distinct",
+    "text": "盐酸氨溴索口服溶液",
+    "forbid": "盐酸氨溴索注射液",
+    "reason": "剂型或名称后缀不同"
+  },
+  {
+    "kind": "distinct",
+    "text": "氨氯地平贝那普利胶囊",
+    "forbid": "氨氯地平贝那普利片（I）",
+    "reason": "剂型或名称后缀不同"
+  },
+  {
+    "kind": "distinct",
+    "text": "氨氯地平贝那普利片（I）",
+    "forbid": "氨氯地平贝那普利胶囊",
+    "reason": "剂型或名称后缀不同"
+  },
+  {
+    "kind": "distinct",
+    "text": "格列吡嗪片",
+    "forbid": "格列喹酮片",
+    "reason": "部分字形相同"
+  },
+  {
+    "kind": "distinct",
+    "text": "格列喹酮片",
+    "forbid": "格列吡嗪片",
+    "reason": "部分字形相同"
+  },
+  {
+    "kind": "distinct",
+    "text": "盐酸左氧氟沙星片",
+    "forbid": "盐酸环丙沙星片",
+    "reason": "部分字形相同"
+  },
+  {
+    "kind": "distinct",
+    "text": "盐酸环丙沙星片",
+    "forbid": "盐酸左氧氟沙星片",
+    "reason": "部分字形相同"
+  },
+  {
+    "kind": "distinct",
+    "text": "连花清咳片",
+    "forbid": "连花清瘟颗粒",
+    "reason": "部分字形相同"
+  },
+  {
+    "kind": "distinct",
+    "text": "连花清瘟颗粒",
+    "forbid": "连花清咳片",
+    "reason": "部分字形相同"
+  },
+  {
+    "kind": "distinct",
+    "text": "阿奇霉素片",
+    "forbid": "克拉霉素片",
+    "reason": "部分字形相同"
+  },
+  {
+    "kind": "distinct",
+    "text": "克拉霉素片",
+    "forbid": "阿奇霉素片",
+    "reason": "部分字形相同"
+  },
+  {
+    "kind": "distinct",
+    "text": "罗红霉素片",
+    "forbid": "琥乙红霉素片",
+    "reason": "部分字形相同"
+  },
+  {
+    "kind": "distinct",
+    "text": "琥乙红霉素片",
+    "forbid": "罗红霉素片",
+    "reason": "部分字形相同"
+  },
+  {
+    "kind": "synthetic",
+    "text": "格列齐特片(Ⅰ)",
+    "forbid": "格列齐特片(Ⅱ)",
+    "reason": "型别不同或缺失"
+  },
+  {
+    "kind": "synthetic",
+    "text": "格列齐特片",
+    "forbid": "格列齐特片(Ⅱ)",
+    "reason": "型别不同或缺失"
+  },
+  {
+    "kind": "synthetic",
+    "text": "氨氯地平贝那普利片（Ⅱ）",
+    "forbid": "氨氯地平贝那普利片（I）",
+    "reason": "型别不同或缺失"
+  },
+  {
+    "kind": "synthetic",
+    "text": "维生素B2软膏",
+    "forbid": "维生素B6软膏",
+    "reason": "数字或字母不同"
+  },
+  {
+    "kind": "synthetic",
+    "text": "维生素A软胶囊",
+    "forbid": "维生素E软胶囊",
+    "reason": "数字或字母不同"
+  },
+  {
+    "kind": "synthetic",
+    "text": "石杉碱甲",
+    "forbid": "石杉碱甲片",
+    "reason": "缺失关键字段"
+  },
+  {
+    "kind": "synthetic",
+    "text": "格列吡嗪",
+    "forbid": "格列吡嗪片",
+    "reason": "缺失关键字段"
+  },
+  {
+    "kind": "synthetic",
+    "text": "阿莫西林",
+    "forbid": "阿莫西林胶囊",
+    "reason": "缺失关键字段"
+  },
+  {
+    "kind": "synthetic",
+    "text": "芪苈强心",
+    "forbid": "芪苈强心胶囊",
+    "reason": "缺失关键字段"
+  },
+  {
+    "kind": "synthetic",
+    "text": "尪痹",
+    "forbid": "尪痹胶囊",
+    "reason": "缺失关键字段"
+  },
+  {
+    "kind": "synthetic",
+    "text": "不是片仔癀",
+    "forbid": "片仔癀",
+    "reason": "否定或非药名语境"
+  },
+  {
+    "kind": "synthetic",
+    "text": "不含板蓝根颗粒",
+    "forbid": "板蓝根颗粒",
+    "reason": "否定或非药名语境"
+  },
+  {
+    "kind": "synthetic",
+    "text": "片仔癀牙膏",
+    "forbid": "片仔癀",
+    "reason": "否定或非药名语境"
+  },
+  {
+    "kind": "synthetic",
+    "text": "云南白药牙膏",
+    "forbid": "云南白药",
+    "reason": "否定或非药名语境"
+  },
+  {
+    "kind": "synthetic",
+    "text": "不含石杉碱甲片",
+    "forbid": "石杉碱甲片",
+    "reason": "否定或非药名语境"
+  },
+  {
+    "kind": "synthetic",
+    "text": "尪痹胶囊12粒",
+    "forbid": "尪痹胶囊",
+    "reason": "不能把整行压缩成单个名称"
+  },
+  {
+    "kind": "synthetic",
+    "text": "片仔癀/片仔癀胶囊",
+    "forbid": "片仔癀",
+    "reason": "不能把整行压缩成单个名称"
+  },
+  {
+    "kind": "synthetic",
+    "text": "芪苈强心胶囊36粒",
+    "forbid": "芪苈强心胶囊",
+    "reason": "不能把整行压缩成单个名称"
+  },
+  {
+    "kind": "synthetic",
+    "text": "石杉碱甲片50μg",
+    "forbid": "石杉碱甲片",
+    "reason": "不能把整行压缩成单个名称"
+  }
+]
